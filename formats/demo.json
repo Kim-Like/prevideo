@@ -1,0 +1,17 @@
+{
+  "id": "demo",
+  "label": "Product demo",
+  "purpose": "Present a finished product, feature or demo we built: what it does for the viewer, shown working.",
+  "defaultViewer": "buyer",
+  "length": [30, 300],
+  "beats": [
+    { "beat": "hook", "types": ["hook"], "required": true, "guide": "Show the result first: the product doing its job on real data." },
+    { "beat": "sting", "types": ["sting"], "required": true },
+    { "beat": "problem", "types": ["title", "footage"], "required": true, "guide": "The viewer's situation in one or two sentences. No invented pain." },
+    { "beat": "walkthrough", "types": ["footage", "split"], "required": true, "min": 1, "guide": "Real use of the product. One feature per scene, with a callout on what matters." },
+    { "beat": "proof", "types": ["metric", "split", "footage", "listen"], "required": false, "guide": "Measured numbers or real usage. Only what the evidence list backs." },
+    { "beat": "takeaway", "types": ["takeaway"], "required": true, "guide": "Who it is for and what it does for them." },
+    { "beat": "outro", "types": ["outro"], "required": true }
+  ],
+  "silverLining": "The viewer knows what the product does for them and who stands behind it."
+}

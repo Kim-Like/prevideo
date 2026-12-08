@@ -1,0 +1,17 @@
+{
+  "id": "learnings",
+  "label": "Learnings",
+  "purpose": "Share a test, comparison or finding: X vs Y, a local model test, a 3D pipeline test. Measured, repeatable, fair.",
+  "defaultViewer": "ai-builder",
+  "length": [40, 480],
+  "beats": [
+    { "beat": "hook", "types": ["hook"], "required": true, "guide": "The question and a teaser of the answer. The viewer's decision this test helps with." },
+    { "beat": "sting", "types": ["sting"], "required": true },
+    { "beat": "method", "types": ["terminal", "footage", "title"], "required": true, "guide": "What we ran, on what hardware, which versions, how many runs. Shown, not just said." },
+    { "beat": "results", "types": ["metric", "split", "listen"], "required": true, "min": 1, "guide": "Measured results with units and method. Both sides run under the same conditions." },
+    { "beat": "limits", "types": ["title", "footage", "terminal", "metric"], "required": false, "guide": "What the test does not show, and the trade-off." },
+    { "beat": "takeaway", "types": ["takeaway"], "required": true, "guide": "The decision rule the viewer can apply." },
+    { "beat": "outro", "types": ["outro"], "required": true }
+  ],
+  "silverLining": "A decision rule or number the viewer can apply to their own choice."
+}

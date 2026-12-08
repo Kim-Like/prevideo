@@ -1,0 +1,2 @@
+21:58:11 up 30 days,  9:04,  6 users,  load average: 27.97, 27.79, 32.26
+(uptime, read just before the voice benchmark started; 16 hardware threads)

@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Local-only HyperFrames: the pinned project CLI, telemetry off, Python and frame caches inside the tool.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)"
+. "$ROOT/bin/node-env.sh"
+export HYPERFRAMES_PYTHON="${HYPERFRAMES_PYTHON:-$ROOT/.venv/bin/python}"
+export HYPERFRAMES_EXTRACT_CACHE_DIR="${HYPERFRAMES_EXTRACT_CACHE_DIR:-$ROOT/.cache/extract}"
+export HYPERFRAMES_EXTRACT_CACHE_MAX_MB="${HYPERFRAMES_EXTRACT_CACHE_MAX_MB:-2048}"
+exec "$ROOT/node_modules/.bin/hyperframes" "$@"

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# prevideo CLI. Local only: HyperFrames telemetry and skill installs are switched off.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)"
+. "$ROOT/bin/node-env.sh"
+exec node "$ROOT/src/cli.mjs" "$@"

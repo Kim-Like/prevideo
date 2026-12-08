@@ -1,0 +1,5 @@
+{ "url": "https://aisoftwarehus.dk", "settle": 2, "steps": [
+  { "mark": "hero" }, { "wait": 6 },
+  { "mark": "scroll-products" }, { "scroll": { "by": 1800, "duration": 4 } },
+  { "mark": "products" }, { "wait": 7 }
+], "tail": 0.5 }

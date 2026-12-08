@@ -1,0 +1,13 @@
+{
+  "kind": "browser",
+  "url": "https://aisoftwarehus.dk",
+  "steps": 6,
+  "events": "site-tour.events.jsonl",
+  "file": "site-tour.mp4",
+  "duration": 18.233,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "capturedAt": "2026-12-08T21:27:19.657Z",
+  "host": "ian-B550M-K"
+}

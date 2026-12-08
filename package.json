@@ -1,0 +1,46 @@
+{
+  "name": "prevideo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local AI video pipeline for coding agents: narrated, captioned videos from real screen recordings and measured results. Built on HyperFrames, Kokoro-82M text to speech and whisper.cpp. No cloud, no paid APIs.",
+  "keywords": [
+    "ai-video",
+    "video-generation",
+    "video-models",
+    "text-to-speech",
+    "kokoro",
+    "whisper",
+    "hyperframes",
+    "programmatic-video",
+    "ai-agents",
+    "screen-recording",
+    "captions",
+    "local-first"
+  ],
+  "homepage": "https://github.com/Kim-Like/prevideo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kim-Like/prevideo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kim-Like/prevideo/issues"
+  },
+  "author": "Kim Like",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "prevideo": "bin/prevideo"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "doctor": "bin/prevideo doctor"
+  },
+  "dependencies": {
+    "gsap": "3.15.0",
+    "hyperframes": "0.10.25",
+    "playwright-core": "1.57.0"
+  }
+}

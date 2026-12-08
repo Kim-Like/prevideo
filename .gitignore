@@ -1,0 +1,32 @@
+# environments and caches
+node_modules/
+.venv/
+.cache/
+scratch/
+
+# generated per episode: rebuild with prevideo (voice → captions → build → render)
+episodes/*/audio/
+episodes/*/captions/
+episodes/*/build/
+episodes/*/renders/
+episodes/*/qa/
+episodes/*/review/*
+!episodes/*/review/verdict.json
+
+# captured media stays local (large; may show customers). Casts and capture metadata are tracked.
+episodes/*/footage/*.mp4
+episodes/*/footage/*.webm
+episodes/*/footage/*.wav
+episodes/*/footage/*.events.jsonl
+
+# audition reels
+voices/
+
+*.log
+.DS_Store
+
+# local settings (Node path and the like)
+.prevideo.env
+
+# approved copies of final renders (the approval record points at them)
+episodes/*/approved/

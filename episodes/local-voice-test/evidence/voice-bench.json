@@ -1,0 +1,78 @@
+{
+  "measuredAt": "2026-12-08T21:02:08.575Z",
+  "host": {
+    "cpu": "AMD Ryzen 7 5700X 8-Core Processor",
+    "threads": 16,
+    "gpuUsed": false,
+    "os": "Linux 7.0.0-42-generic"
+  },
+  "tools": {
+    "hyperframes": "0.10.25",
+    "tts": "kokoro-v1.0 (kokoro-onnx, CPU)",
+    "asr": "whisper.cpp small.en"
+  },
+  "method": "Each voice synthesizes the same 34-word script 3 times through `hyperframes tts` (one CLI call each, model load included, no cache). Time = median wall clock. Accuracy = words whisper.cpp small.en heard exactly right, aligned to the script.",
+  "text": "Our agents write the code, run the tests and record the screen. Kokoro reads the narration on the processor, whisper checks every word, and the finished video never leaves our own server in Denmark.",
+  "results": [
+    {
+      "voice": "af_heart",
+      "runsSeconds": [
+        14.253,
+        14.364,
+        14.017
+      ],
+      "medianSeconds": 14.253,
+      "audioSeconds": 11.797,
+      "secondsPerMinuteOfSpeech": 72.5,
+      "heard": "Our agents write the code, run the tests, and record the screen. Kokoro reads the narration on the processor, Whisper checks every word, and the finished video never leaves our own server in Denmark.",
+      "wordsRight": 34,
+      "words": 34,
+      "wordAccuracyPct": 100
+    },
+    {
+      "voice": "am_michael",
+      "runsSeconds": [
+        17.898,
+        19,
+        14.637
+      ],
+      "medianSeconds": 17.898,
+      "audioSeconds": 13.099,
+      "secondsPerMinuteOfSpeech": 82,
+      "heard": "Our agents write the code, run the tests, and record the screen. Kokoro reads the narration on the processor, whisper checks every word, and the finished video never leaves our own server in Denmark.",
+      "wordsRight": 34,
+      "words": 34,
+      "wordAccuracyPct": 100
+    },
+    {
+      "voice": "bf_emma",
+      "runsSeconds": [
+        13.393,
+        12.805,
+        13.394
+      ],
+      "medianSeconds": 13.393,
+      "audioSeconds": 11.243,
+      "secondsPerMinuteOfSpeech": 71.5,
+      "heard": "Our agents write the code, run the tests and record the screen. Kokoro reads the narration on the processor, whisper checks every word, and the finished video never leaves our own server in Denmark.",
+      "wordsRight": 34,
+      "words": 34,
+      "wordAccuracyPct": 100
+    },
+    {
+      "voice": "bm_george",
+      "runsSeconds": [
+        14.11,
+        14.297,
+        11.854
+      ],
+      "medianSeconds": 14.11,
+      "audioSeconds": 12.651,
+      "secondsPerMinuteOfSpeech": 66.9,
+      "heard": "Our agents write the code, run the tests and record the screen. Kokoro reads the narration on the processor, Whisper checks every word and the finished video never leaves our own server in Denmark.",
+      "wordsRight": 34,
+      "words": 34,
+      "wordAccuracyPct": 100
+    }
+  ]
+}

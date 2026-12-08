@@ -1,0 +1,17 @@
+{
+  "id": "behind-the-scenes",
+  "label": "Behind the build",
+  "purpose": "Show how we build software with AI: the real session, the real tools, what went wrong and what we changed.",
+  "defaultViewer": "ai-builder",
+  "length": [45, 600],
+  "beats": [
+    { "beat": "hook", "types": ["hook"], "required": true, "guide": "Open on the most interesting real moment of the build. State the viewer's question and what they will learn." },
+    { "beat": "sting", "types": ["sting"], "required": true },
+    { "beat": "goal", "types": ["title", "footage", "terminal"], "required": true, "guide": "What we set out to build, for whom, and the constraint that made it hard." },
+    { "beat": "process", "types": ["footage", "terminal", "split"], "required": true, "min": 1, "guide": "Real footage of the work. Name what to look at." },
+    { "beat": "turn", "types": ["footage", "terminal", "split", "title"], "required": false, "guide": "What broke or surprised us, and the change we made." },
+    { "beat": "takeaway", "types": ["takeaway"], "required": true, "guide": "The method or pitfall the viewer can reuse." },
+    { "beat": "outro", "types": ["outro"], "required": true }
+  ],
+  "silverLining": "A method or pitfall another AI builder can reuse."
+}

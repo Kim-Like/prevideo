@@ -1,0 +1,129 @@
+{
+  "slug": "site-tour",
+  "brand": "aisoftwarehus",
+  "format": "demo",
+  "internal": "Template test for the footage scenes (hook on footage, callout, zoom). Every claim is what the front page says on screen. Not for publishing as is.",
+  "title": "A short tour of aisoftwarehus.dk",
+  "viewer": {
+    "persona": "buyer",
+    "who": "People who buy software for municipalities, tourism organisations and companies",
+    "situation": "They have heard our name and want to know what we build before they get in touch",
+    "question": "Who is AI Softwarehus, and what do they build?"
+  },
+  "promise": "Who we are and what we build, in under a minute.",
+  "takeaway": [
+    "Web software for municipalities, tourism and companies.",
+    "Built with AI, hosted in Denmark, sold as a subscription."
+  ],
+  "cta": {
+    "line": "See the solutions on our website.",
+    "url": "aisoftwarehus.dk"
+  },
+  "evidence": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "beat": "hook",
+      "say": "This is our front page. We build web software with AI, and we run it in Denmark.",
+      "text": {
+        "kicker": "aisoftwarehus.dk",
+        "headline": "Software built with AI, run in Denmark.",
+        "highlight": "built with AI"
+      },
+      "media": {
+        "src": "footage/site-tour.mp4",
+        "start": 0
+      }
+    },
+    {
+      "id": "sting",
+      "type": "sting",
+      "beat": "sting"
+    },
+    {
+      "id": "problem",
+      "type": "title",
+      "beat": "problem",
+      "text": {
+        "kicker": "Who we build for",
+        "headline": "Software for municipalities, tourism and companies.",
+        "highlight": "municipalities",
+        "body": "Sold as a subscription and hosted in Denmark."
+      },
+      "say": "We build for municipalities, tourism organisations and companies. They pay a subscription, and we host the software in Denmark."
+    },
+    {
+      "id": "walkthrough",
+      "type": "footage",
+      "beat": "walkthrough",
+      "title": "Three product families",
+      "note": "Maps, platforms and apps, as the front page lists them.",
+      "media": {
+        "src": "footage/site-tour.mp4",
+        "start": 8.6
+      },
+      "callout": {
+        "x": 0.5,
+        "y": 0.34,
+        "label": "CMS and CRM",
+        "at": 2.4
+      },
+      "say": "Further down, the products sit in three families: maps, platforms such as our CMS and CRM, and apps."
+    },
+    {
+      "id": "compare",
+      "type": "split",
+      "beat": "walkthrough",
+      "left": {
+        "label": "The promise",
+        "media": {
+          "src": "footage/site-tour.mp4",
+          "start": 1
+        },
+        "result": "Built with AI, run in Denmark."
+      },
+      "right": {
+        "label": "The products",
+        "media": {
+          "src": "footage/site-tour.mp4",
+          "start": 11.5,
+          "rate": 0.5,
+          "speedLabel": "Half speed"
+        },
+        "result": "Maps, platforms and apps."
+      },
+      "resultsAt": 1.6,
+      "say": "The top of the page makes the promise. The products underneath are what it buys you."
+    },
+    {
+      "id": "proof",
+      "type": "footage",
+      "beat": "proof",
+      "media": {
+        "src": "footage/site-tour.mp4",
+        "start": 10.6
+      },
+      "zoom": {
+        "x": 0.16,
+        "y": 0.28,
+        "w": 0.66,
+        "h": 0.3,
+        "at": 0.8
+      },
+      "say": "Each one was built for a company in our own network, and the page names them."
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "beat": "takeaway",
+      "say": "So that is us. Web software for municipalities, tourism and companies. Built with AI, hosted in Denmark, sold as a subscription."
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "beat": "outro",
+      "say": "See the solutions at aisoftwarehus.dk."
+    }
+  ]
+}

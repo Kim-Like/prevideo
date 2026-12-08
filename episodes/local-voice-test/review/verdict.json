@@ -1,0 +1,30 @@
+{
+  "verdict": "pass",
+  "scores": {
+    "viewer_fit": 5,
+    "promise": 5,
+    "proof": 4,
+    "silver_lining": 5,
+    "honesty": 5,
+    "tone": 4,
+    "brand": 5
+  },
+  "notes": [
+    "Optional, takeaway: the first sentence repeats the qualifiers from speed and is dense to hear. A shorter line works if the 34-word basis and model load stay in.",
+    "Optional, method: the screen note names 'hyperframes tts', but the voice never says which tool was used. Saying it would help a developer repeat the test.",
+    "Check at render, method and listen: the terminal must show the real benchmark run, and all four clips must be audible and labelled by voice name. The script's screen fields do not show this."
+  ],
+  "rewrites": [
+    {
+      "scene": "takeaway",
+      "say": "With model load included, our 34-word runs scaled to 67 to 82 seconds per minute of speech. Time a short script on your own machine. For us, that is fast enough to re-voice short scripts after every edit. Whisper heard every word here. So pick the voice by ear."
+    },
+    {
+      "scene": "method",
+      "say": "Each voice read the same 34-word script, 3 times. Every run was a fresh hyperframes tts call, with the model loaded each time. CPU only, no graphics card."
+    }
+  ],
+  "hash": "44e338cf942edc2d18ea6dd64fe8e2ec59f0735de153f0031821efa7f23eb438",
+  "reviewer": "claude -p claude-sonnet-5-5",
+  "reviewedAt": "2026-12-08T21:40:04.119Z"
+}

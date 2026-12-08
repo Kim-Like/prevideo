@@ -1,0 +1,202 @@
+{
+  "id": "aisoftwarehus",
+  "name": "AI Softwarehus",
+  "url": "aisoftwarehus.dk",
+  "promise": "Software built with AI. Hosted in Denmark.",
+  "colors": {
+    "ground": "#F5F1E9",
+    "card": "#FBF9F4",
+    "ink": "#0F5144",
+    "body": "#24332E",
+    "muted": "#4F625B",
+    "jade": "#209B78",
+    "sage": "#CDD6CB",
+    "accent": "#F38D50",
+    "line": "#F1BE79",
+    "terminal": "#13261F",
+    "terminalInk": "#EDEBE3"
+  },
+  "fonts": {
+    "display": {
+      "family": "Urbanist",
+      "files": [
+        "fonts/urbanist-latin-wght-normal.woff2",
+        "fonts/urbanist-latin-ext-wght-normal.woff2"
+      ],
+      "weight": "100 900"
+    },
+    "body": {
+      "family": "Albert Sans",
+      "files": [
+        "fonts/albert-sans-latin-wght-normal.woff2",
+        "fonts/albert-sans-latin-ext-wght-normal.woff2"
+      ],
+      "weight": "100 900"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "files": [
+        "fonts/JetBrainsMono-400.woff2"
+      ],
+      "weight": "400",
+      "bold": "fonts/JetBrainsMono-700.woff2"
+    }
+  },
+  "logo": {
+    "horizontal": "logo/ai-softwarehus-logo-horizontal.svg",
+    "stacked": "logo/ai-softwarehus-logo-stacked.svg",
+    "mark": "logo/ai-softwarehus-mark.svg",
+    "pieceOrder": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "wordmarkX": 100
+  },
+  "voice": {
+    "engine": "kokoro",
+    "id": "bm_george",
+    "speed": 1,
+    "lang": "en-gb",
+    "status": "chosen by Kim 2026-12-08",
+    "audition": [
+      "af_heart",
+      "am_michael",
+      "bf_emma",
+      "bm_george"
+    ]
+  },
+  "captions": {
+    "burnIn": true,
+    "engine": "whisper",
+    "model": "small.en",
+    "language": "en",
+    "wordsPerGroup": [
+      3,
+      5
+    ]
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "sequence": [
+    "hook",
+    "sting",
+    "content",
+    "takeaway",
+    "outro"
+  ],
+  "formats": {
+    "behind-the-scenes": "Behind the build",
+    "demo": "Product demo",
+    "learnings": "Learnings"
+  },
+  "outro": {
+    "headline": "Software built with AI.",
+    "sub": "Hosted in Denmark.",
+    "endScreenSeconds": 8
+  },
+  "personas": {
+    "ai-builder": {
+      "who": "Developers and tech leads who build software with AI agents",
+      "wants": "Working methods, honest numbers, what broke and how it was fixed",
+      "value": "A method, a number or a pitfall they can use in their own build this week"
+    },
+    "buyer": {
+      "who": "People in organisations and municipalities who buy software",
+      "wants": "Proof that AI-built software works, is maintained and has someone standing behind it",
+      "value": "A clear picture of what the product does for them and who answers for it"
+    }
+  },
+  "tone": "tone.md",
+  "lint": {
+    "maxSentenceWords": 22,
+    "hookMaxWords": 32,
+    "wordsPerMinute": [
+      130,
+      180
+    ],
+    "bannedPhrases": [
+      "game-changer",
+      "game changer",
+      "revolutionary",
+      "revolutionise",
+      "revolutionize",
+      "seamless",
+      "seamlessly",
+      "unleash",
+      "unlock the power",
+      "supercharge",
+      "cutting-edge",
+      "cutting edge",
+      "next-level",
+      "next level",
+      "leverage",
+      "delve",
+      "in today's video",
+      "hey guys",
+      "smash that",
+      "like and subscribe",
+      "you won't believe",
+      "mind-blowing",
+      "mind blowing",
+      "insane",
+      "crazy fast",
+      "magic",
+      "effortless",
+      "effortlessly",
+      "world-class",
+      "best-in-class",
+      "state-of-the-art",
+      "robust solution",
+      "empower",
+      "harness the power",
+      "elevate"
+    ],
+    "unbackedSuperlatives": [
+      "fastest",
+      "best",
+      "cheapest",
+      "only",
+      "first",
+      "most accurate",
+      "perfect",
+      "always works",
+      "never fails",
+      "guaranteed"
+    ],
+    "spelling": {
+      "3D-kortet": "3Dkortet",
+      "3D kortet": "3Dkortet",
+      "3d-kortet": "3Dkortet",
+      "AI-Softwarehus": "AI Softwarehus",
+      "Ai Softwarehus": "AI Softwarehus",
+      "AI Software hus": "AI Softwarehus",
+      "Softwarehouse": "Softwarehus",
+      "3D Tailor": "3Dtailor",
+      "3D-tailor": "3Dtailor"
+    },
+    "avoidNames": []
+  },
+  "lexicon": {
+    "AI Softwarehus": "A I Softwarehoos",
+    "aisoftwarehus.dk": "A I softwarehoos dot D K",
+    "3Dkortet": "three D kortet",
+    "3Dtailor": "three D tailor",
+    "HyperFrames": "Hyper Frames",
+    "TTS": "text to speech",
+    "ASR": "speech recognition",
+    "FPS": "frames per second",
+    "LLM": "L L M",
+    "GPU": "G P U",
+    "CPU": "C P U",
+    "ms": "milliseconds"
+  },
+  "rights": {
+    "fonts": "Urbanist, Albert Sans, JetBrains Mono: SIL Open Font License 1.1",
+    "logo": "AI Softwarehus brand v1.0 (trademark of its owner; not covered by the code licence)"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "slug": "local-voice-test",
+  "brand": "aisoftwarehus",
+  "format": "learnings",
+  "voice": {
+    "id": "af_heart",
+    "lang": "en-us",
+    "note": "Pinned: Kim approved this episode with the Heart voice (2026-12-08). The brand narrator is George."
+  },
+  "title": "Four local voices, one CPU: what free narration costs",
+  "viewer": {
+    "persona": "ai-builder",
+    "who": "Developers who build software with AI and want to publish their work as video",
+    "situation": "They want narration for build videos without paying for a voice service",
+    "question": "Is local text to speech good enough, and what does it cost on a CPU?"
+  },
+  "promise": "What local narration costs on a CPU, and how to pick the voice.",
+  "takeaway": [
+    "Ours scaled to 67 to 82 seconds per minute of speech. Time your own.",
+    "For us, fast enough to re-voice short scripts after every edit.",
+    "Whisper heard every word here: pick the voice by ear."
+  ],
+  "cta": {
+    "line": "Questions about the setup? Ask in the comments.",
+    "url": "aisoftwarehus.dk"
+  },
+  "lexicon": {
+    "aisoftwarehus.dk": "A I softwarehoos dot D K",
+    "34-word": "thirty-four word"
+  },
+  "evidence": [
+    {
+      "id": "script-words",
+      "label": "Words in the test script",
+      "value": 34,
+      "unit": "words",
+      "method": "Counted by the benchmark script (voice-bench.mjs)",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "runs-per-voice",
+      "label": "Runs per voice",
+      "value": 3,
+      "unit": "runs",
+      "method": "Benchmark setting, each run a fresh hyperframes tts call",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "spm-bm_george",
+      "label": "George",
+      "value": 66.9,
+      "decimals": 1,
+      "unit": "seconds of wall-clock time per minute of speech",
+      "method": "Median wall clock of 3 hyperframes tts calls (model load included) ÷ audio length × 60; CPU only, busy shared server",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "spm-bf_emma",
+      "label": "Emma",
+      "value": 71.5,
+      "decimals": 1,
+      "unit": "seconds of wall-clock time per minute of speech",
+      "method": "Median wall clock of 3 hyperframes tts calls (model load included) ÷ audio length × 60; CPU only, busy shared server",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "spm-af_heart",
+      "label": "Heart",
+      "value": 72.5,
+      "decimals": 1,
+      "unit": "seconds of wall-clock time per minute of speech",
+      "method": "Median wall clock of 3 hyperframes tts calls (model load included) ÷ audio length × 60; CPU only, busy shared server",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "spm-am_michael",
+      "label": "Michael",
+      "value": 82,
+      "decimals": 1,
+      "unit": "seconds of wall-clock time per minute of speech",
+      "method": "Median wall clock of 3 hyperframes tts calls (model load included) ÷ audio length × 60; CPU only, busy shared server",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "michael-spread",
+      "label": "Spread of Michael's three runs",
+      "value": 4.4,
+      "decimals": 1,
+      "unit": "seconds",
+      "method": "Slowest minus fastest run: 19.000 − 14.637 s",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "load-before",
+      "label": "Server load before the run",
+      "value": 28,
+      "unit": "load average (1 min, 16 threads)",
+      "method": "uptime, read just before the benchmark: 27.97",
+      "source": "evidence/host-load.txt"
+    },
+    {
+      "id": "words-bm_george",
+      "label": "George",
+      "value": 34,
+      "unit": "words heard right, of 34",
+      "method": "whisper.cpp small.en transcript aligned to the 34-word script, exact word matches",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "words-bf_emma",
+      "label": "Emma",
+      "value": 34,
+      "unit": "words heard right, of 34",
+      "method": "whisper.cpp small.en transcript aligned to the 34-word script, exact word matches",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "words-af_heart",
+      "label": "Heart",
+      "value": 34,
+      "unit": "words heard right, of 34",
+      "method": "whisper.cpp small.en transcript aligned to the 34-word script, exact word matches",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "words-am_michael",
+      "label": "Michael",
+      "value": 34,
+      "unit": "words heard right, of 34",
+      "method": "whisper.cpp small.en transcript aligned to the 34-word script, exact word matches",
+      "source": "evidence/voice-bench.json"
+    },
+    {
+      "id": "michael-audio",
+      "label": "Length of Michael's test recording",
+      "value": 13.1,
+      "decimals": 1,
+      "unit": "seconds of speech",
+      "method": "ffprobe duration of the 34-word script as read by am_michael",
+      "source": "evidence/voice-bench.json"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "say": "Is a local voice good enough for our build videos, and what does it cost on a CPU? You will hear four voices, and see what generating them costs on our server.",
+      "text": {
+        "headline": "Can a local voice narrate our videos?",
+        "highlight": "local voice"
+      },
+      "allowNumbers": []
+    },
+    {
+      "id": "sting",
+      "type": "sting"
+    },
+    {
+      "id": "method",
+      "type": "terminal",
+      "beat": "method",
+      "cast": "footage/voice-bench.cast",
+      "label": "Voice benchmark · CPU only",
+      "title": "Same script, four voices",
+      "note": "34 words, 3 runs each, a fresh hyperframes tts call every time, model load included. CPU only.",
+      "facts": [
+        "script-words",
+        "runs-per-voice"
+      ],
+      "say": "Each voice read the same 34-word script, 3 times. Every run was a fresh call on the CPU, with the model loaded each time. No graphics card."
+    },
+    {
+      "id": "speed",
+      "type": "metric",
+      "beat": "results",
+      "title": "Generation time, scaled to one minute of speech",
+      "claims": [
+        "spm-bm_george",
+        "spm-bf_emma",
+        "spm-af_heart",
+        "spm-am_michael"
+      ],
+      "facts": [
+        "runs-per-voice",
+        "script-words"
+      ],
+      "lowerIsBetter": true,
+      "note": "Median of 3 runs, model load included. Scaled from a 34-word script; longer scripts not tested. CPU only, busy shared server.",
+      "say": "We scaled each result to one minute of speech, with model load included. Scaled that way, the four medians ran from 67 to 82 seconds, on our busy shared server. Longer scripts were not tested."
+    },
+    {
+      "id": "listen",
+      "type": "listen",
+      "beat": "results",
+      "title": "Hear them: the same line, four voices",
+      "say": "Speed tells half the story. Here is each voice, saying the same line.",
+      "samples": [
+        {
+          "label": "George",
+          "sub": "bm_george · British",
+          "voice": "bm_george",
+          "text": "Our agents write the code, run the tests and record the screen."
+        },
+        {
+          "label": "Emma",
+          "sub": "bf_emma · British",
+          "voice": "bf_emma",
+          "text": "Our agents write the code, run the tests and record the screen."
+        },
+        {
+          "label": "Heart",
+          "sub": "af_heart · American",
+          "voice": "af_heart",
+          "text": "Our agents write the code, run the tests and record the screen."
+        },
+        {
+          "label": "Michael",
+          "sub": "am_michael · American",
+          "voice": "am_michael",
+          "text": "Our agents write the code, run the tests and record the screen."
+        }
+      ]
+    },
+    {
+      "id": "clarity",
+      "type": "metric",
+      "beat": "results",
+      "title": "Whisper heard every word",
+      "claims": [
+        "words-bm_george",
+        "words-bf_emma",
+        "words-af_heart",
+        "words-am_michael"
+      ],
+      "facts": [
+        "script-words"
+      ],
+      "higherIsBetter": true,
+      "note": "Exact word matches, whisper.cpp small.en, aligned to the script. It checks clarity for a machine, not how natural a voice sounds.",
+      "say": "Then whisper listened to each recording. It got all 34 words right, for every voice. So in this test, the words came through. How natural each voice sounds is your call: you just heard them."
+    },
+    {
+      "id": "limits",
+      "type": "title",
+      "beat": "limits",
+      "text": {
+        "kicker": "Read the gap with care",
+        "headline": "This test cannot rank their speed.",
+        "highlight": "rank their speed",
+        "body": "Time to generate Michael's 13-second clip varied by 4.4 seconds across three runs. Load average just before the run: 28, on 16 threads."
+      },
+      "facts": [
+        "michael-spread",
+        "load-before",
+        "michael-audio"
+      ],
+      "allowNumbers": [
+        16
+      ],
+      "say": "Do not rank their speed on this. Across three runs, the time to generate Michael's 13-second clip varied by 4.4 seconds. The server was also busy with other jobs."
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "say": "Ours scaled to 67 to 82 seconds per minute of speech, from a 34-word script with model load included. Time a short script on your own machine. For us, that is fast enough to re-voice short scripts after every edit. Whisper heard every word here. So pick the voice by ear.",
+      "facts": [
+        "spm-bm_george",
+        "spm-am_michael",
+        "script-words"
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "say": "That was the test. Questions about the setup? Ask in the comments."
+    }
+  ]
+}
